@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instagram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Top Header -->
+    <header class="mobile-header" aria-label="Mobile header">
+      <button class="brand-btn" data-nav="home" aria-label="Instagram Home">
+        <span class="brand-wordmark">Instagram</span>
+      </button>
+      <div class="mobile-header-actions">
+        <button class="icon-btn" id="mobileCreateBtn" aria-label="Create post" title="Create post">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9" />
+            <line x1="12" y1="7.5" x2="12" y2="16.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+            <line x1="7.5" y1="12" x2="16.5" y2="12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button class="icon-btn" data-nav="notifications" aria-label="Notifications" title="Notifications">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <path d="M16.792 3.904A4.989 4.989 0 0 1 21.5 9.122c0 3.072-2.652 4.959-5.197 7.222-2.512 2.243-3.865 3.469-4.303 3.752-.477-.309-2.143-1.823-4.303-3.752C5.141 14.072 2.5 12.167 2.5 9.122a4.989 4.989 0 0 1 4.708-5.218 4.21 4.21 0 0 1 3.675 1.941c.84 1.175.98 1.763 1.12 1.763s.278-.588 1.11-1.766a4.17 4.17 0 0 1 3.679-1.938Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+          </svg>
+          <span class="dot-badge" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Left Sidebar (Desktop & Tablet) -->
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-inner">
+        <button class="sidebar-brand" data-nav="home" aria-label="Instagram Home">
+          <span class="brand-wordmark sidebar-wordmark">Instagram</span>
+          <span class="brand-glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" class="icon">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.9" />
+              <circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" />
+            </svg>
+          </span>
+        </button>
+
+        <nav class="sidebar-nav" aria-label="Main menu">
+          <button class="nav-item active" data-nav="home" aria-current="page">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <path d="M9.005 16.545a2.997 2.997 0 0 1 2.997-2.997A2.997 2.997 0 0 1 15 16.545V22h7V11.543L12 2 2 11.543V22h7.005Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+                <path d="M22 23h-6.001a1 1 0 0 1-1-1v-5.455a2.997 2.997 0 1 0-5.993 0V22a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V11.543a1.002 1.002 0 0 1 .31-.724l10-9.543a1.001 1.001 0 0 1 1.38 0l10 9.543a1.002 1.002 0 0 1 .31.724V22a1 1 0 0 1-1 1Z" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="nav-label">Home</span>
+          </button>
+
+          <button class="nav-item" data-nav="search">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="7.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+                <line x1="16.2" y1="16.2" x2="21.2" y2="21.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="7.5" fill="none" stroke="currentColor" stroke-width="2.6" />
+                <line x1="16.2" y1="16.2" x2="21.2" y2="21.2" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="nav-label">Search</span>
+          </button>
+
+          <button class="nav-item" data-nav="explore">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+                <polygon points="10.2,10.2 15.8,8.2 13.8,13.8 8.2,15.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+                <path d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Zm3.9 6.3-1.9 5.2-5.2 1.9 1.9-5.2 5.2-1.9Z" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="nav-label">Explore</span>
+          </button>
+
+          <button class="nav-item" data-nav="reels">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+                <line x1="2.5" y1="8.2" x2="21.5" y2="8.2" stroke="currentColor" stroke-width="1.9" />
+                <line x1="8" y1="2.5" x2="10.5" y2="8.2" stroke="currentColor" stroke-width="1.9" />
+                <line x1="14.5" y1="2.5" x2="17" y2="8.2" stroke="currentColor" stroke-width="1.9" />
+                <polygon points="10.2,11.6 15.5,14.8 10.2,18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+                <path d="M17 2.5H7A4.5 4.5 0 0 0 2.5 7v1.2h19V7A4.5 4.5 0 0 0 17 2.5ZM2.5 10.2V17A4.5 4.5 0 0 0 7 21.5h10a4.5 4.5 0 0 0 4.5-4.5v-6.8Zm7.7 8.1v-5.7l4.9 2.85Z" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="nav-label">Reels</span>
+          </button>
+
+          <button class="nav-item" data-nav="messages">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <path d="M22 3 9.218 10.083M11.698 20.334 22 3.001H2l7.218 7.083 2.48 10.25Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+                <path d="M12.003 2.001a9.705 9.705 0 1 1 0 19.4 10.876 10.876 0 0 1-2.895-.384.798.798 0 0 0-.533.04l-1.984.876a.801.801 0 0 1-1.123-.708l-.054-1.78a.806.806 0 0 0-.27-.569 9.49 9.49 0 0 1-3.14-7.175 9.65 9.65 0 0 1 10-9.7Z" fill="currentColor" />
+              </svg>
+              <span class="count-badge" aria-label="2 unread messages">2</span>
+            </span>
+            <span class="nav-label">Messages</span>
+          </button>
+
+          <button class="nav-item" data-nav="notifications">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <path d="M16.792 3.904A4.989 4.989 0 0 1 21.5 9.122c0 3.072-2.652 4.959-5.197 7.222-2.512 2.243-3.865 3.469-4.303 3.752-.477-.309-2.143-1.823-4.303-3.752C5.141 14.072 2.5 12.167 2.5 9.122a4.989 4.989 0 0 1 4.708-5.218 4.21 4.21 0 0 1 3.675 1.941c.84 1.175.98 1.763 1.12 1.763s.278-.588 1.11-1.766a4.17 4.17 0 0 1 3.679-1.938Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+              </svg>
+              <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+                <path d="M16.792 3.904A4.989 4.989 0 0 1 21.5 9.122c0 3.072-2.652 4.959-5.197 7.222-2.512 2.243-3.865 3.469-4.303 3.752-.477-.309-2.143-1.823-4.303-3.752C5.141 14.072 2.5 12.167 2.5 9.122a4.989 4.989 0 0 1 4.708-5.218 4.21 4.21 0 0 1 3.675 1.941c.84 1.175.98 1.763 1.12 1.763s.278-.588 1.11-1.766a4.17 4.17 0 0 1 3.679-1.938Z" fill="currentColor" />
+              </svg>
+              <span class="dot-badge" aria-hidden="true"></span>
+            </span>
+            <span class="nav-label">Notifications</span>
+          </button>
+
+          <button class="nav-item" id="createNavBtn" data-action="open-create">
+            <span class="nav-icon">
+              <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.9" />
+                <line x1="12" y1="7.5" x2="12" y2="16.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+                <line x1="7.5" y1="12" x2="16.5" y2="12" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="nav-label">Create</span>
+          </button>
+
+          <button class="nav-item" data-nav="profile">
+            <span class="nav-icon">
+              <img class="nav-avatar" id="sidebarAvatar" alt="Your profile" />
+            </span>
+            <span class="nav-label">Profile</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="more-menu-wrap">
+            <button class="nav-item" id="moreMenuBtn" aria-expanded="false" aria-controls="morePopover">
+              <span class="nav-icon">
+                <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+                  <line x1="3.5" y1="6" x2="20.5" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <line x1="3.5" y1="12" x2="20.5" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <line x1="3.5" y1="18" x2="20.5" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="nav-label">More</span>
+            </button>
+            <div class="more-popover hidden" id="morePopover" role="menu">
+              <button class="popover-item" id="themeToggleBtn" role="menuitem">
+                <span>Switch appearance</span>
+                <span class="popover-meta" id="themeLabel">Dark</span>
+              </button>
+              <button class="popover-item" data-nav="profile" role="menuitem">
+                <span>Your profile</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Slide-out Drawer: Search -->
+    <section class="side-drawer hidden" id="searchDrawer" aria-label="Search posts and accounts">
+      <div class="drawer-header">
+        <h2>Search</h2>
+        <button class="icon-btn drawer-close" data-close-drawer aria-label="Close search">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-search-box">
+        <svg viewBox="0 0 24 24" class="search-inline-icon" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+          <line x1="15.8" y1="15.8" x2="20.5" y2="20.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <input type="search" id="searchInput" placeholder="Search captions or usernames..." autocomplete="off" />
+        <button class="search-clear hidden" id="searchClearBtn" aria-label="Clear search">&times;</button>
+      </div>
+      <div class="drawer-divider"></div>
+      <div class="drawer-content" id="searchResults"></div>
+    </section>
+
+    <!-- Slide-out Drawer: Notifications -->
+    <section class="side-drawer hidden" id="notificationsDrawer" aria-label="Notifications">
+      <div class="drawer-header">
+        <h2>Notifications</h2>
+        <button class="icon-btn drawer-close" data-close-drawer aria-label="Close notifications">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="drawer-content" id="notificationsList"></div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="mainContent">
+      <!-- Home View -->
+      <div class="home-layout" id="homeView">
+        <section class="feed-column" aria-label="Home feed">
+          <!-- Stories Bar -->
+          <div class="stories-wrapper">
+            <button class="stories-arrow prev hidden" id="storiesPrev" aria-label="Previous stories">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <div class="stories-track" id="storiesTrack" role="list"></div>
+            <button class="stories-arrow next" id="storiesNext" aria-label="Next stories">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Posts Feed -->
+          <div class="feed-list" id="feedList" aria-live="polite"></div>
+        </section>
+
+        <!-- Right Sidebar (Suggestions) -->
+        <aside class="right-sidebar" aria-label="Suggested accounts">
+          <div class="current-user-card" id="currentUserCard"></div>
+
+          <div class="suggestions-header">
+            <span>Suggested for you</span>
+            <button class="text-btn small strong" id="seeAllSuggestionsBtn">See All</button>
+          </div>
+
+          <div class="suggestions-list" id="suggestionsList"></div>
+
+          <footer class="sidebar-legal">
+            <div class="legal-links">
+              <a href="#about">About</a> ·
+              <a href="#help">Help</a> ·
+              <a href="#press">Press</a> ·
+              <a href="#api">API</a> ·
+              <a href="#jobs">Jobs</a> ·
+              <a href="#privacy">Privacy</a> ·
+              <a href="#terms">Terms</a>
+            </div>
+            <p>&copy; 2026 INSTAGRAM CLONE · PHASE 1 UI</p>
+          </footer>
+        </aside>
+      </div>
+
+      <!-- Profile View (Preview Grid) -->
+      <section class="profile-view hidden" id="profileView" aria-label="Profile page">
+        <div class="profile-header" id="profileHeader"></div>
+        <div class="profile-tabs">
+          <button class="profile-tab active" type="button">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" />
+              <line x1="9" y1="3" x2="9" y2="21" stroke="currentColor" stroke-width="2" />
+              <line x1="15" y1="3" x2="15" y2="21" stroke="currentColor" stroke-width="2" />
+              <line x1="3" y1="9" x2="21" y2="9" stroke="currentColor" stroke-width="2" />
+              <line x1="3" y1="15" x2="21" y2="15" stroke="currentColor" stroke-width="2" />
+            </svg>
+            <span>POSTS</span>
+          </button>
+        </div>
+        <div class="profile-grid" id="profileGrid"></div>
+      </section>
+
+      <!-- Placeholder Views for Explore / Reels / Messages -->
+      <section class="placeholder-view hidden" id="placeholderView" aria-live="polite">
+        <div class="placeholder-card">
+          <div class="placeholder-icon" id="placeholderIcon"></div>
+          <h2 id="placeholderTitle">Section</h2>
+          <p id="placeholderText">This view is part of the sidebar navigation layout and can be expanded in a future phase.</p>
+          <button class="btn btn-primary" data-nav="home">Back to Home Feed</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+      <button class="mobile-nav-btn active" data-nav="home" aria-label="Home">
+        <svg viewBox="0 0 24 24" class="icon icon-outline" aria-hidden="true">
+          <path d="M9.005 16.545a2.997 2.997 0 0 1 2.997-2.997A2.997 2.997 0 0 1 15 16.545V22h7V11.543L12 2 2 11.543V22h7.005Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+        </svg>
+        <svg viewBox="0 0 24 24" class="icon icon-filled" aria-hidden="true">
+          <path d="M22 23h-6.001a1 1 0 0 1-1-1v-5.455a2.997 2.997 0 1 0-5.993 0V22a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V11.543a1.002 1.002 0 0 1 .31-.724l10-9.543a1.001 1.001 0 0 1 1.38 0l10 9.543a1.002 1.002 0 0 1 .31.724V22a1 1 0 0 1-1 1Z" fill="currentColor" />
+        </svg>
+      </button>
+      <button class="mobile-nav-btn" data-nav="search" aria-label="Search">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="7.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+          <line x1="16.2" y1="16.2" x2="21.2" y2="21.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" />
+        </svg>
+      </button>
+      <button class="mobile-nav-btn" data-nav="explore" aria-label="Explore">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+          <polygon points="10.2,10.2 15.8,8.2 13.8,13.8 8.2,15.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <button class="mobile-nav-btn" data-nav="reels" aria-label="Reels">
+        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+          <line x1="2.5" y1="8.2" x2="21.5" y2="8.2" stroke="currentColor" stroke-width="1.9" />
+          <polygon points="10.2,11.6 15.5,14.8 10.2,18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        </svg>
+      </button>
+      <button class="mobile-nav-btn" data-nav="profile" aria-label="Profile">
+        <img class="nav-avatar" id="mobileAvatar" alt="Your profile" />
+      </button>
+    </nav>
+  </div>
+
+  <!-- Create Post Modal -->
+  <div class="modal-backdrop hidden" id="createPostModal" role="dialog" aria-modal="true" aria-labelledby="createModalTitle">
+    <button class="modal-outer-close" data-close-modal="createPostModal" aria-label="Close modal">&times;</button>
+    <form class="modal-dialog post-modal" id="createPostForm" novalidate>
+      <div class="modal-header">
+        <button type="button" class="text-btn muted" data-close-modal="createPostModal">Cancel</button>
+        <h2 id="createModalTitle">Create new post</h2>
+        <button type="submit" class="text-btn accent strong" id="createSubmitBtn">Share</button>
+      </div>
+      <div class="post-modal-body">
+        <div class="upload-pane" id="createDropzone">
+          <input type="file" id="createImageInput" accept="image/*" hidden />
+          <div class="upload-empty" id="createUploadEmpty">
+            <svg viewBox="0 0 64 52" width="64" height="52" aria-hidden="true">
+              <rect x="4" y="6" width="42" height="34" rx="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+              <circle cx="17" cy="18" r="4" fill="none" stroke="currentColor" stroke-width="2.2" />
+              <path d="M5 33l11-11 9 9 8-8 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+              <rect x="20" y="16" width="40" height="30" rx="5" fill="var(--bg-elevated)" stroke="currentColor" stroke-width="2.2" />
+              <polygon points="35,24 47,31 35,38" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+            </svg>
+            <p class="upload-title">Drag photos here</p>
+            <button type="button" class="btn btn-primary" id="createSelectFileBtn">Select from computer</button>
+          </div>
+          <div class="upload-preview hidden" id="createPreviewWrap">
+            <img id="createPreviewImg" alt="New post preview" />
+            <button type="button" class="preview-change-btn" id="createChangeFileBtn">Change photo</button>
+          </div>
+        </div>
+
+        <div class="post-details-pane">
+          <div class="modal-author">
+            <img id="createModalAvatar" alt="" />
+            <span id="createModalUsername"></span>
+          </div>
+          <label class="sr-only" for="createCaptionInput">Caption</label>
+          <textarea
+            id="createCaptionInput"
+            class="caption-textarea"
+            placeholder="Write a caption..."
+            maxlength="2200"
+          ></textarea>
+          <div class="caption-meta">
+            <span class="form-error" id="createFormError"></span>
+            <span class="char-count"><span id="createCharCount">0</span>/2,200</span>
+          </div>
+          <div class="modal-field-row">
+            <input type="text" id="createLocationInput" placeholder="Add location" maxlength="60" />
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- Edit Post Modal -->
+  <div class="modal-backdrop hidden" id="editPostModal" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+    <button class="modal-outer-close" data-close-modal="editPostModal" aria-label="Close modal">&times;</button>
+    <form class="modal-dialog post-modal" id="editPostForm" novalidate>
+      <div class="modal-header">
+        <button type="button" class="text-btn muted" data-close-modal="editPostModal">Cancel</button>
+        <h2 id="editModalTitle">Edit post</h2>
+        <button type="submit" class="text-btn accent strong">Done</button>
+      </div>
+      <div class="post-modal-body">
+        <div class="upload-pane">
+          <input type="file" id="editImageInput" accept="image/*" hidden />
+          <div class="upload-preview">
+            <img id="editPreviewImg" alt="Post image preview" />
+            <button type="button" class="preview-change-btn" id="editChangeFileBtn">Replace photo</button>
+          </div>
+        </div>
+
+        <div class="post-details-pane">
+          <div class="modal-author">
+            <img id="editModalAvatar" alt="" />
+            <span id="editModalUsername"></span>
+          </div>
+          <label class="sr-only" for="editCaptionInput">Caption</label>
+          <textarea
+            id="editCaptionInput"
+            class="caption-textarea"
+            placeholder="Write a caption..."
+            maxlength="2200"
+          ></textarea>
+          <div class="caption-meta">
+            <span class="form-error" id="editFormError"></span>
+            <span class="char-count"><span id="editCharCount">0</span>/2,200</span>
+          </div>
+          <div class="modal-field-row">
+            <input type="text" id="editLocationInput" placeholder="Add location" maxlength="60" />
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8" />
+              <circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- Post Options (Three-dot) Modal -->
+  <div class="modal-backdrop hidden" id="postMenuModal" role="dialog" aria-modal="true" aria-label="Post options">
+    <div class="modal-dialog action-sheet">
+      <button type="button" class="sheet-btn danger" id="menuDeleteBtn">Delete</button>
+      <button type="button" class="sheet-btn" id="menuEditBtn">Edit</button>
+      <button type="button" class="sheet-btn" id="menuCopyLinkBtn">Copy link</button>
+      <button type="button" class="sheet-btn last" data-close-modal="postMenuModal">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Delete Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="deleteConfirmModal" role="dialog" aria-modal="true" aria-labelledby="deleteModalTitle">
+    <div class="modal-dialog confirm-dialog">
+      <div class="confirm-header">
+        <h2 id="deleteModalTitle">Delete post?</h2>
+        <p>Are you sure you want to delete this post? This removes it from your feed.</p>
+      </div>
+      <button type="button" class="sheet-btn danger" id="confirmDeleteBtn">Delete</button>
+      <button type="button" class="sheet-btn last" data-close-modal="deleteConfirmModal">Cancel</button>
+    </div>
+  </div>
+
+  <!-- Story Viewer Modal -->
+  <div class="modal-backdrop story-backdrop hidden" id="storyModal" role="dialog" aria-modal="true" aria-label="Story viewer">
+    <button class="modal-outer-close" data-close-modal="storyModal" aria-label="Close story">&times;</button>
+    <div class="story-viewer">
+      <div class="story-progress"><div class="story-progress-fill" id="storyProgressFill"></div></div>
+      <div class="story-viewer-header">
+        <img id="storyViewerAvatar" alt="" />
+        <span id="storyViewerUser"></span>
+        <span class="story-viewer-time" id="storyViewerTime">2h</span>
+      </div>
+      <img id="storyViewerImage" class="story-viewer-media" alt="Story content" />
+      <button class="story-nav-area prev" id="storyPrevBtn" aria-label="Previous story"></button>
+      <button class="story-nav-area next" id="storyNextBtn" aria-label="Next story"></button>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

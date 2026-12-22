@@ -1,0 +1,46 @@
+Phase 1 – Frontend UI Development
+HTML, CSS, JavaScript
+- [ ] Instagram Desktop Layout.
+- [ ] Left Sidebar (Home, Search, Explore, Reels, Messages, Notifications, Create).
+- [ ] Stories Section.
+- [ ] Home Feed Design.
+- [ ] Post Cards.
+- [ ] Right Sidebar (Suggestions).
+- [ ] Create Post Modal.
+- [ ] Edit Post Modal.
+- [ ] Responsive Design.
+Phase 2 – Backend & Database
+Node.js, Express.js, MongoDB
+- [ ] Node.js & Express Server.
+- [ ] MongoDB Connection.
+- [ ] Mongoose Schema & Model.
+- [ ] REST API Routes.
+- [ ] Create Post API (POST).
+- [ ] Get All Posts API (GET).
+- [ ] Update Post API (PUT).
+- [ ] Delete Post API (DELETE).
+- [ ] Thunder Client Testing.
+Phase 3 – CRUD & Instagram Features
+Full Stack Integration
+- [ ] Frontend + Backend Connection.
+- [ ] New Post Upload (Image + Caption).
+- [ ] Display Posts in Feed.
+- [ ] Edit Post.
+- [ ] Delete Post.
+- [ ] Like / Unlike Posts.
+- [ ] Add Comments.
+- [ ] Delete Comments.
+- [ ] Image Upload using Multer.
+- [ ] Profile Page with Post Grid.
+Phase 4 – Final Features & Testing
+Final Development
+- [ ] Search Posts.
+- [ ] Post Time / Date Display.
+- [ ] Like Counter.
+- [ ] Comment Counter.
+- [ ] Three-dot Menu (Edit / Delete).
+- [ ] Image Preview.
+- [ ] Error Handling.
+- [ ] Complete CRUD Testing.
+- [ ] Responsive Design Testing.
+- [ ] Final UI Improvements.
